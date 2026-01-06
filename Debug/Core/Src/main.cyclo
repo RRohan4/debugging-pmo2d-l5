@@ -1,0 +1,8 @@
+../Core/Src/main.cpp:77:5:int main()	2
+../Core/Src/main.cpp:219:6:void SystemClock_Config()	4
+../Core/Src/main.cpp:270:13:void MX_I2C1_Init()	4
+../Core/Src/main.cpp:318:13:void MX_ICACHE_Init()	3
+../Core/Src/main.cpp:348:13:void MX_DMA_Init()	1
+../Core/Src/main.cpp:370:13:void MX_GPIO_Init()	1
+../Core/Src/main.cpp:387:17:void HAL_I2C_MemRxCpltCallback(I2C_HandleTypeDef*)	1
+../Core/Src/main.cpp:400:6:void Error_Handler()	1

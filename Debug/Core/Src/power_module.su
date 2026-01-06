@@ -1,0 +1,9 @@
+../Core/Inc/power_module_datatypes.hpp:16:3:constexpr PMData_t::PMData_t()	16	static
+../Core/Src/power_module.cpp:12:1:PowerModule::PowerModule(I2C_HandleTypeDef*)	16	static
+../Core/Src/power_module.cpp:15:6:bool PowerModule::init()	40	static
+../Core/Src/power_module.cpp:51:6:bool PowerModule::writeRegister(uint16_t, uint8_t*, uint16_t, I2C_HandleTypeDef*)	32	static
+../Core/Src/power_module.cpp:62:6:bool PowerModule::readRegister(uint16_t, uint8_t*, uint16_t, I2C_HandleTypeDef*)	32	static
+../Core/Src/power_module.cpp:73:6:void PowerModule::I2C_MemRxCpltCallback()	24	static
+../Core/Src/power_module.cpp:102:6:void PowerModule::parse(I2C_HandleTypeDef*)	24	static
+../Core/Src/power_module.cpp:108:6:bool PowerModule::readData(PMData_t*)	160	static
+../Core/Src/power_module.cpp:130:20:I2C_HandleTypeDef* PowerModule::getI2C()	16	static
